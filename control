@@ -1,0 +1,9 @@
+Package: com.cydia.love.spotcc
+Name: SpotCC
+Version: 1.1.0-18
+Architecture: iphoneos-arm64
+Description: Redirect the Home Screen Spotlight pull-down gesture to Control Center.
+Maintainer: SpotCC Port
+Author: SpotCC Port
+Section: Tweaks
+Depends: mobilesubstrate
